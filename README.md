@@ -8,7 +8,6 @@ Main branch contains this README and shared repository configuration (CI, templa
 Apps keep their own package.json, native config, and README where needed.
 # Branches (examples)
 guess-number-app
-list-app
 meal-app
 
 # Quick start (per-branch)
